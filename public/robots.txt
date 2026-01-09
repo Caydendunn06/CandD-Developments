@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://candd-developments.com/sitemap.xml
